@@ -188,9 +188,9 @@ python3 -m pytest tests/ -v --cov=llm_scanner --cov-report=term-missing
 
 ## Related projects
 
-- [attack-simulation-framework](https://github.com/rumaiiis/attack-simulation-framework) -- MITRE ATT&CK adversary simulation for purple team exercises
+- [ai-agent-detection-pack](https://github.com/rumaiiis/ai-agent-detection-pack) -- Detection rules for offensive AI agents
 - [detection-as-code](https://github.com/rumaiiis/detection-as-code) -- CI/CD pipeline for Sigma rule testing and SIEM deployment
-- [threat-intel-platform](https://github.com/rumaiiis/threat-intel-platform) -- STIX/TAXII threat intelligence processing
+- [container-security-scanner](https://github.com/rumaiiis/container-security-scanner) -- Container security scanning
 
 ## Author
 
