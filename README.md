@@ -3,6 +3,7 @@
 [![CI](https://github.com/rumaiiis/llm-security-scanner/actions/workflows/ci.yml/badge.svg)](https://github.com/rumaiiis/llm-security-scanner/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
+[![Docker](https://img.shields.io/badge/docker-ready-blue?style=flat-square)](https://hub.docker.com/r/rumaiiis/llm-security-scanner)
 
 Defensive security scanner for LLM-integrated applications. Tests for prompt injection, data leakage, PII exposure, jailbreak resistance, insecure tool-use chains, RAG pipeline poisoning, and output validation issues. Designed for blue teams validating AI deployments before production.
 
