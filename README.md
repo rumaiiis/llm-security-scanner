@@ -8,6 +8,10 @@
 
 Defensive security scanner for LLM-integrated applications. Tests for prompt injection, data leakage, PII exposure, jailbreak resistance, insecure tool-use chains, RAG pipeline poisoning, and output validation issues. Designed for blue teams validating AI deployments before production.
 
+<p align="center">
+  <img src="assets/demo.svg" alt="Demo" width="800" />
+</p>
+
 ## Why this exists
 
 Organizations deploying LLM-powered applications need a structured way to validate that their guardrails, input sanitization, output filtering, and data handling meet security requirements. This scanner runs 90+ test cases across 7 categories, evaluates responses for compromise indicators, and generates a scored HTML report with OWASP LLM Top 10 mapping and prioritized remediation steps.

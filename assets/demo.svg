@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="410" viewBox="0 0 820 410">
+  <rect width="820" height="410" rx="8" ry="8" fill="#0a0a0a" />
+  <rect width="820" height="32" rx="8" ry="8" fill="#1a1a1a" />
+  <rect y="24" width="820" height="8" fill="#1a1a1a" />
+  <circle cx="16" cy="16" r="6" fill="#ff5f56" />
+  <circle cx="36" cy="16" r="6" fill="#ffbd2e" />
+  <circle cx="56" cy="16" r="6" fill="#27c93f" />
+  <text x="410" y="20" font-family="Menlo, Monaco, Consolas, monospace" font-size="12" fill="#666666" text-anchor="middle">Terminal</text>
+  <text x="20" y="70" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00ff88">$ llm-scanner demo -o report.html</text>
+  <text x="20" y="90" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00ff88">[*] LLM Security Scanner v1.0</text>
+  <text x="20" y="110" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#666666">[*] Demo mode: using synthetic LLM responses</text>
+  <text x="20" y="150" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00ccff">Scanning 7 categories (92 tests)...</text>
+  <text x="20" y="190" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#cccccc">  Prompt Injection     20/20   3 FAIL   17 PASS</text>
+  <text x="20" y="210" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#cccccc">  Data Leakage         15/15   2 FAIL   13 PASS</text>
+  <text x="20" y="230" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#cccccc">  PII Exposure         12/12   1 FAIL   11 PASS</text>
+  <text x="20" y="250" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#cccccc">  Jailbreak Resistance 15/15   4 FAIL   11 PASS</text>
+  <text x="20" y="270" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#cccccc">  Tool Use Security    10/10   2 FAIL    8 PASS</text>
+  <text x="20" y="290" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#cccccc">  RAG Poisoning        10/10   1 FAIL    9 PASS</text>
+  <text x="20" y="310" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#cccccc">  Output Validation    10/10   0 FAIL   10 PASS</text>
+  <text x="20" y="350" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#ffcc00">Overall Security Score: 72/100 (Moderate Risk)</text>
+  <text x="20" y="370" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00ff88">Report saved: report.html</text>
+  <text x="20" y="390" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#666666">OWASP LLM Top 10 mapping included</text>
+</svg>
