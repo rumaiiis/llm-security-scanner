@@ -31,6 +31,12 @@ dev = [
     "pytest-cov>=4.0",
 ]
 
+[project.urls]
+Homepage = "https://github.com/rumaiiis/llm-security-scanner"
+Repository = "https://github.com/rumaiiis/llm-security-scanner"
+Documentation = "https://rumaiiis.github.io/llm-security-scanner"
+Issues = "https://github.com/rumaiiis/llm-security-scanner/issues"
+
 [project.scripts]
 llm-scanner = "llm_scanner.cli:main"
 
